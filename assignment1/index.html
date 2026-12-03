@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelWeather | Weather Planner</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container">
+            <a href="#" class="brand">
+                <span class="brand-icon">&#9728;</span>
+                TravelWeather
+            </a>
+            <span class="header-label">SMART TRAVEL PLANNER</span>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <p class="eyebrow">TRAVEL WEATHER PLANNER</p>
+            <h1>Know the weather<br>before you go.</h1>
+            <p class="hero-description">
+                Search for any city and discover its current weather
+                and the forecast for the next 7 days.
+            </p>
+
+            <form id="search-form" class="search-form">
+                <input
+                    type="text"
+                    id="city-input"
+                    placeholder="Enter a city (e.g. Paris)"
+                    aria-label="City name"
+                    autocomplete="off"
+                    required
+                >
+                <button type="submit" id="search-button">
+                    Search Weather
+                </button>
+            </form>
+
+            <p id="search-status" class="search-status" role="status">
+                Try searching for Paris or Ramallah.
+            </p>
+        </section>
+
+        <section id="weather-content" class="weather-content" hidden>
+
+            <div class="weather-layout">
+
+                <article class="card current-card">
+                    <div class="location-heading">
+                        <div>
+                            <p class="card-label">CURRENT WEATHER</p>
+                            <h2 id="city-name">--</h2>
+                            <p id="city-meta" class="city-meta">--</p>
+                        </div>
+                        <span id="weather-icon" class="weather-icon" aria-hidden="true">&#9729;</span>
+                    </div>
+
+                    <div class="temperature-wrap">
+                        <p id="current-temp" class="temperature">--&deg;</p>
+                        <div>
+                            <p id="current-description" class="condition">--</p>
+                            <p id="current-time" class="updated-time">--</p>
+                        </div>
+                    </div>
+
+                    <div class="metrics-grid">
+
+                        <div class="metric">
+                            <span>Feels Like</span>
+                            <strong id="feels-like">--</strong>
+                        </div>
+
+                        <div class="metric">
+                            <span>Humidity</span>
+                            <strong id="humidity">--</strong>
+                        </div>
+
+                        <div class="metric">
+                            <span>Wind Speed</span>
+                            <strong id="wind-speed">--</strong>
+                        </div>
+
+                        <div class="metric">
+                            <span>Precipitation</span>
+                            <strong id="precipitation">--</strong>
+                        </div>
+
+                    </div>
+                </article>
+
+                <article class="card forecast-card">
+
+                    <div class="forecast-heading">
+                        <div>
+                            <p class="card-label">WEATHER OUTLOOK</p>
+                            <h2>7-Day Forecast</h2>
+                        </div>
+                        <span class="forecast-badge">Including today</span>
+                    </div>
+
+                    <div id="forecast-list" class="forecast-list">
+                    </div>
+
+                    <div class="travel-recommendation">
+                        <p class="recommendation-label">SMART TRAVEL TIP</p>
+                        <h3>&#9992;&#65039; Best Day to Travel</h3>
+                        <p id="best-day">--</p>
+                        <p id="best-day-details">--</p>
+                        <p class="recommendation-note">
+                            A weather-based suggestion for outdoor plans, not a travel safety assessment.
+                        </p>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <footer>
+            Weather and geocoding data provided by
+            <a href="https://open-meteo.com/"
+               target="_blank"
+               rel="noopener noreferrer">Open-Meteo</a>.
+            <a href="https://creativecommons.org/licenses/by/4.0/"
+               target="_blank" rel="noopener noreferrer">CC BY 4.0</a>.
+        </footer>
+
+    </main>
+
+</body>
+</html>
